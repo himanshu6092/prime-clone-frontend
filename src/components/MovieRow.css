@@ -1,0 +1,21 @@
+.movie-row { padding: 0 40px; margin-bottom: 32px; }
+
+.movie-row h2 {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.movie-row-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #444 transparent;
+}
+
+.movie-row-list::-webkit-scrollbar { height: 4px; }
+.movie-row-list::-webkit-scrollbar-track { background: transparent; }
+.movie-row-list::-webkit-scrollbar-thumb { background: #444; border-radius: 2px; }

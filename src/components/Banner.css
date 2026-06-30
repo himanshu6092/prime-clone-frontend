@@ -1,0 +1,63 @@
+.banner {
+  position: relative;
+  height: 85vh;
+  background-size: cover;
+  background-position: center top;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, transparent 60%),
+              linear-gradient(to top, #0f0f0f 0%, transparent 40%);
+}
+
+.banner-content {
+  position: absolute;
+  bottom: 120px;
+  left: 40px;
+  max-width: 500px;
+  z-index: 2;
+}
+
+.banner-content h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin: 0 0 12px;
+  color: white;
+}
+
+.banner-content p {
+  font-size: 15px;
+  color: #ccc;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.banner-buttons { display: flex; gap: 12px; }
+
+.btn-play {
+  background: #00a8e1;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-list {
+  background: rgba(255,255,255,0.2);
+  color: white;
+  border: 1px solid white;
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.banner-skeleton {
+  height: 85vh;
+  background: #1a1a1a;
+}

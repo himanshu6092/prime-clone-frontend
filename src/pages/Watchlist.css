@@ -1,0 +1,42 @@
+.watchlist-page {
+  background: #0f0f0f;
+  min-height: 100vh;
+  padding: 100px 40px 40px;
+}
+
+.watchlist-page h1 { color: white; font-size: 28px; margin-bottom: 24px; }
+
+.watchlist-empty { color: #aaa; font-size: 16px; }
+
+.watchlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.watchlist-card {
+  border-radius: 6px;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
+.watchlist-card img { width: 100%; display: block; }
+
+.watchlist-card-info {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.watchlist-card-info p { color: white; font-size: 12px; margin: 0; }
+
+.watchlist-card-info button {
+  background: #e5534b;
+  color: white;
+  border: none;
+  padding: 5px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+}
